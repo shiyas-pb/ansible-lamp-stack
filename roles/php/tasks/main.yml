@@ -1,0 +1,10 @@
+- name: Install PHP packages
+  yum:
+    name: "{{ php_packages }}"
+    state: present
+
+- name: Start and enable PHP-FPM
+  service:
+    name: "{{ php_fpm_service }}"
+    state: started
+    enabled: true
