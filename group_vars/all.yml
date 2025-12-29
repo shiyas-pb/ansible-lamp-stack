@@ -1,0 +1,21 @@
+# MariaDB
+mariadb_root_password: "ChangeThisStrongPassword"
+
+# Apache
+apache_packages:
+  - httpd
+apache_service: httpd
+
+# PHP
+php_packages:
+  - php
+  - php-fpm
+  - php-mysqlnd
+  - php-cli
+  - php-common
+php_fpm_service: php-fpm
+
+# Firewall
+firewall_services:
+  - http
+  - https
