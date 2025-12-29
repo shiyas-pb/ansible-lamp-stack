@@ -1,0 +1,5 @@
+[remote_servers]
+192.168.1.240 ansible_user=devopsadmin ansible_become=true 
+
+[local_server]
+localhost ansible_connection=local ansible_become=true
