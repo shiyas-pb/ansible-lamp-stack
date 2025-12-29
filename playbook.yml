@@ -1,0 +1,9 @@
+- name: Deploy LAMP Stack
+  hosts: lamp
+  become: true
+
+  roles:
+    - apache
+    - php
+    - mariadb
+    - firewall
