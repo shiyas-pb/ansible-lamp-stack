@@ -1,0 +1,10 @@
+- name: Install Apache
+  yum:
+    name: "{{ apache_packages }}"
+    state: present
+
+- name: Start and enable Apache
+  service:
+    name: "{{ apache_service }}"
+    state: started
+    enabled: true
